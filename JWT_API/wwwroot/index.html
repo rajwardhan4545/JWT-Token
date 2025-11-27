@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JWT Login Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Employee Portal Login</h1>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" type="email" required placeholder="test@mail.com">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input id="password" type="password" required placeholder="123">
+            </div>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p id="loginStatus" class="status"></p>
+
+        <hr>
+
+        <div id="employeeSection" class="hidden">
+            <h2>Employees</h2>
+            <button id="loadEmployeesBtn">Load Employees</button>
+            <pre id="employeesOutput"></pre>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

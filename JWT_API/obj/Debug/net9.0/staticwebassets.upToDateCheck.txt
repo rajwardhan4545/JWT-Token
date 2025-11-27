@@ -1,0 +1,6 @@
+wwwroot\app.js
+wwwroot\index.html
+wwwroot\style.css
+C:\Users\aniru\Desktop\SM-VITA\C++\Codes\JWT_API\JWT_API\wwwroot\app.js
+C:\Users\aniru\Desktop\SM-VITA\C++\Codes\JWT_API\JWT_API\wwwroot\index.html
+C:\Users\aniru\Desktop\SM-VITA\C++\Codes\JWT_API\JWT_API\wwwroot\style.css
